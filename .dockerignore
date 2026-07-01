@@ -1,0 +1,8 @@
+.venv/
+Final_Tech_A/
+Final_Tech_B/
+models/
+reports/
+features/
+*.pdf
+__pycache__/

@@ -1,0 +1,8 @@
+{
+  "model": "resnet50",
+  "best_epoch_by_val_loss": 6,
+  "best_val_loss": 0.6324823670387268,
+  "val_samples": 250,
+  "roc_auc": 0.746870109546166,
+  "accuracy": 0.648
+}

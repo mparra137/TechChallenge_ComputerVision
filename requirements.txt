@@ -1,0 +1,11 @@
+timm
+torch
+torchvision
+scikit-learn
+pandas
+numpy
+matplotlib
+seaborn
+joblib
+pillow
+opencv-python-headless
